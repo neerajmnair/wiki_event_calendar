@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wiki NITC Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="search-wrapper">
+<div class="search-container">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search events..."
+    >
+
+    <button id="searchBtn">
+        Search
+    </button>
+</div>
+<div id="searchResults"></div>
+</div>
+<div id="calendar"></div>
+<div id="calendar"></div>
+<div id="eventModal" class="modal hidden">
+
+    <div class="modal-content">
+
+        <span id="closeBtn">&times;</span>
+
+        <h2 id="eventTitle"></h2>
+
+        <p id="eventDate"></p>
+
+        <p id="eventOrganizer"></p>
+
+        <p id="eventType"></p>
+
+        <p id="eventDescription"></p>
+
+        <a id="eventPage" target="_blank">
+            View Wiki Page
+        </a>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
