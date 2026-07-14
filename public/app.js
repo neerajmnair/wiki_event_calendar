@@ -6,11 +6,9 @@ document.addEventListener("DOMContentLoaded",async() => {
     const calendarEl = document.getElementById("calendar");
     allEvents = await fetchEvents();
 
-    console.log(allEvents)
     document.getElementById("searchBtn")
 .addEventListener("click", () => {
 
-   console.log("Search clicked");
     const query = document
         .getElementById("searchInput")
         .value
@@ -87,30 +85,6 @@ div.addEventListener("click", () => {
 });
 });
 async function fetchEvents() {
-
-    const response = await fetch(
-        "https://wiki.fosscell.org/api.php?action=cargoquery&tables=Events&fields=title,year,month,day,description,type,organizer&format=json&origin=*"
-    );
-
-    const data = await response.json();
-    console.log(data);
-    return data.cargoquery
-    .filter(item => {
-        const e = item.title;
-        return e.year && e.month && e.day;
-    })
-    .map(item => {
-        const event = item.title;
-
-        return {
-            title: event.title,
-            start: `${event.year}-${event.month.trim().padStart(2, "0")}-${event.day.trim().padStart(2, "0")}`,
-            extendedProps: {
-        description: event.description,
-        organizer: event.organizer,
-        type: event.type
-    }
-        };
-    });
-
+    const response = await fetch("/api/events");
+    return await response.json();
 }

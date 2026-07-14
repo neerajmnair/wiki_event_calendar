@@ -1,0 +1,30 @@
+{
+  "name": "eventcalendar",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajmnair/wiki_event_calendar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/neerajmnair/wiki_event_calendar/issues"
+  },
+  "homepage": "https://github.com/neerajmnair/wiki_event_calendar#readme",
+  "dependencies": {
+    "@hono/node-server": "^2.0.8",
+    "hono": "^4.12.30"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
